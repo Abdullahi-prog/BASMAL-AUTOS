@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Our Cars | Bashmal Autos</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/cars.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">BASHMAL<span>AUTOS</span></a>
+            </div>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="cars.html" class="active">Cars</a>
+                <a href="services.html">Services</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Explore Our <span class="accent">Cars</span></h1>
+            <p>Discover the finest selection of popular Nigerian-used and market vehicles in the Bashmal Autos inventory.</p>
+        </div>
+    </section>
+
+    <!-- Search and Filter Section -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-wrapper">
+                <div class="search-box">
+                    <input type="text" id="carSearch" placeholder="Search by car name...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="filters-grid">
+                    <select id="brandFilter">
+                        <option value="all">All Brands</option>
+                        <option value="toyota">Toyota</option>
+                        <option value="lexus">Lexus</option>
+                        <option value="honda">Honda</option>
+                        <option value="mercedes">Mercedes-Benz</option>
+                        <option value="audi">Audi</option>
+                        <option value="bmw">BMW</option>
+                    </select>
+                    <select id="priceFilter">
+                        <option value="all">Price Range</option>
+                        <option value="0-10">Under ₦10M</option>
+                        <option value="10-30">₦10M - ₦30M</option>
+                        <option value="30-60">₦30M - ₦60M</option>
+                        <option value="60+">Above ₦60M</option>
+                    </select>
+                    <select id="fuelFilter">
+                        <option value="all">Fuel Type</option>
+                        <option value="petrol">Petrol</option>
+                        <option value="diesel">Diesel</option>
+                        <option value="hybrid">Hybrid</option>
+                    </select>
+                    <select id="transmissionFilter">
+                        <option value="all">Transmission</option>
+                        <option value="automatic">Automatic</option>
+                        <option value="manual">Manual</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cars Grid Section -->
+    <section class="cars-grid-section">
+        <div class="container">
+            <div class="cars-grid" id="carsGrid">
+                <!-- Car 1 -->
+                <div class="car-card" data-id="1" data-brand="toyota" data-price="12500000" data-fuel="petrol" data-transmission="automatic">
+                    <div class="car-img">
+                        <img src="assets/images/toyota corolla.jpg" alt="Toyota Corolla">
+                    </div>
+                    <div class="car-info">
+                        <h3>Toyota Corolla</h3>
+                        <p class="price">₦12,500,000</p>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar-alt"></i> 2015</span>
+                            <span><i class="fas fa-road"></i> 85,000 km</span>
+                            <span><i class="fas fa-gas-pump"></i> Petrol</span>
+                            <span><i class="fas fa-cog"></i> Automatic</span>
+                        </div>
+                        <button class="btn btn-outline view-car-btn">View Car</button>
+                    </div>
+                </div>
+                <!-- Car 2 -->
+                <div class="car-card" data-id="2" data-brand="toyota" data-price="14000000" data-fuel="petrol" data-transmission="automatic">
+                    <div class="car-img">
+                        <img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=800&q=80" alt="Toyota Camry (Muscle)">
+                    </div>
+                    <div class="car-info">
+                        <h3>Toyota Camry (Muscle)</h3>
+                        <p class="price">₦14,000,000</p>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar-alt"></i> 2014</span>
+                            <span><i class="fas fa-road"></i> 92,000 km</span>
+                            <span><i class="fas fa-gas-pump"></i> Petrol</span>
+                            <span><i class="fas fa-cog"></i> Automatic</span>
+                        </div>
+                        <button class="btn btn-outline view-car-btn">View Car</button>
+                    </div>
+                </div>
+                <!-- Car 3 -->
+                <div class="car-card" data-id="3" data-brand="toyota" data-price="35000000" data-fuel="petrol" data-transmission="automatic">
+                    <div class="car-img">
+                        <img src="assets/images/sienna.jpg" alt="Toyota Corolla">
+                    </div>
+                    <div class="car-info">
+                        <h3>Toyota sienna</h3>
+                        <p class="price">₦5,000,000</p>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar-alt"></i> 2016</span>
+                            <span><i class="fas fa-road"></i> 75,000 km</span>
+                            <span><i class="fas fa-gas-pump"></i> Petrol</span>
+                            <span><i class="fas fa-cog"></i> Automatic</span>
+                        </div>
+                        <button class="btn btn-outline view-car-btn">View Car</button>
+                    </div>
+                </div>
+                <!-- Car 4 -->
+                <div class="car-card" data-id="4" data-brand="bmw" data-price="18500000" data-fuel="petrol" data-transmission="automatic">
+                    <div class="car-img">
+                        <img src="assets/images/venza.jpg" alt="BMW Sports">
+                    </div>
+                    <div class="car-info">
+                        <h3>Venza</h3>
+                        <p class="price">₦18,500,000</p>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar-alt"></i> 2015</span>
+                            <span><i class="fas fa-road"></i> 88,000 km</span>
+                            <span><i class="fas fa-gas-pump"></i> Petrol</span>
+                            <span><i class="fas fa-cog"></i> Automatic</span>
+                        </div>
+                        <button class="btn btn-outline view-car-btn">View Car</button>
+                    </div>
+                </div>
+                <!-- Car 5 -->
+                <div class="car-card" data-id="5" data-brand="audi" data-price="9500000" data-fuel="petrol" data-transmission="automatic">
+                    <div class="car-img">
+                        <img src="assets/images/2010 corolla.jpg" alt="Audi">
+                    </div>
+                    <div class="car-info">
+                        <h3>2010 corolla</h3>
+                        <p class="price">₦9,500,000</p>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar-alt"></i> 2012</span>
+                            <span><i class="fas fa-road"></i> 110,000 km</span>
+                            <span><i class="fas fa-gas-pump"></i> Petrol</span>
+                            <span><i class="fas fa-cog"></i> Automatic</span>
+                        </div>
+                        <button class="btn btn-outline view-car-btn">View Car</button>
+                    </div>
+                </div>
+                <!-- Car 6 -->
+                <div class="car-card" data-id="6" data-brand="toyota" data-price="42000000" data-fuel="petrol" data-transmission="automatic">
+                    <div class="car-img">
+                        <img src="https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&w=800&q=80" alt="Toyota Highlander">
+                    </div>
+                    <div class="car-info">
+                        <h3>Toyota Highlander</h3>
+                        <p class="price">₦42,000,000</p>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar-alt"></i> 2018</span>
+                            <span><i class="fas fa-road"></i> 65,000 km</span>
+                            <span><i class="fas fa-gas-pump"></i> Petrol</span>
+                            <span><i class="fas fa-cog"></i> Automatic</span>
+                        </div>
+                        <button class="btn btn-outline view-car-btn">View Car</button>
+                    </div>
+                </div>
+                <!-- Car 7 -->
+                <div class="car-card" data-id="7" data-brand="mercedes" data-price="28000000" data-fuel="petrol" data-transmission="automatic">
+                    <div class="car-img">
+                        <img src="assets/images/c300.jpg    " alt="Mercedes-Benz C300">
+                    </div>
+                    <div class="car-info">
+                        <h3>Mercedes-Benz C300</h3>
+                        <p class="price">₦28,000,000</p>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar-alt"></i> 2017</span>
+                            <span><i class="fas fa-road"></i> 55,000 km</span>
+                            <span><i class="fas fa-gas-pump"></i> Petrol</span>
+                            <span><i class="fas fa-cog"></i> Automatic</span>
+                        </div>
+                        <button class="btn btn-outline view-car-btn">View Car</button>
+                    </div>
+                </div>
+                <!-- Car 8 -->
+                <div class="car-card" data-id="8" data-brand="toyota" data-price="75000000" data-fuel="diesel" data-transmission="automatic">
+                    <div class="car-img">
+                        <img src="assets/images/lexus 350 osb.jpg" alt="Toyota Prado">
+                    </div>
+                    <div class="car-info">
+                        <h3>Lexus 350</h3>
+                        <p class="price">₦75,000,000</p>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar-alt"></i> 2020</span>
+                            <span><i class="fas fa-road"></i> 35,000 km</span>
+                            <span><i class="fas fa-gas-pump"></i> Diesel</span>
+                            <span><i class="fas fa-cog"></i> Automatic</span>
+                        </div>
+                        <button class="btn btn-outline view-car-btn">View Car</button>
+                    </div>
+                </div>
+                <!-- Car 9 -->
+                <div class="car-card" data-id="9" data-brand="toyota" data-price="16000000" data-fuel="petrol" data-transmission="automatic">
+                    <div class="car-img">
+                        <img src="assets/images/honda accord.jpg" alt="Toyota Sienna">
+                    </div>
+                    <div class="car-info">
+                        <h3>Honda Accord</h3>
+                        <p class="price">₦16,000,000</p>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar-alt"></i> 2015</span>
+                            <span><i class="fas fa-road"></i> 95,000 km</span>
+                            <span><i class="fas fa-gas-pump"></i> Petrol</span>
+                            <span><i class="fas fa-cog"></i> Automatic</span>
+                        </div>
+                        <button class="btn btn-outline view-car-btn">View Car</button>
+                    </div>
+                </div>
+                <!-- Car 10 -->
+                <div class="car-card" data-id="10" data-brand="lexus" data-price="22000000" data-fuel="petrol" data-transmission="automatic">
+                    <div class="car-img">
+                        <img src="https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=800&q=80" alt="Lexus ES 350">
+                    </div>
+                    <div class="car-info">
+                        <h3>Lexus ES 350</h3>
+                        <p class="price">₦22,000,000</p>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar-alt"></i> 2015</span>
+                            <span><i class="fas fa-road"></i> 72,000 km</span>
+                            <span><i class="fas fa-gas-pump"></i> Petrol</span>
+                            <span><i class="fas fa-cog"></i> Automatic</span>
+                        </div>
+                        <button class="btn btn-outline view-car-btn">View Car</button>
+                    </div>
+                </div>
+                <!-- Car 11 -->
+                <div class="car-card" data-id="11" data-brand="toyota" data-price="6500000" data-fuel="petrol" data-transmission="automatic">
+                    <div class="car-img">
+                        <img src="assets/images/big daddy.jpg" alt="Toyota Camry (Big Daddy)">
+                    </div>
+                    <div class="car-info">
+                        <h3>Toyota Camry (Big Daddy)</h3>
+                        <p class="price">₦6,500,000</p>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar-alt"></i> 2005</span>
+                            <span><i class="fas fa-road"></i> 150,000 km</span>
+                            <span><i class="fas fa-gas-pump"></i> Petrol</span>
+                            <span><i class="fas fa-cog"></i> Automatic</span>
+                        </div>
+                        <button class="btn btn-outline view-car-btn">View Car</button>
+                    </div>
+                </div>
+                <!-- Car 12 -->
+                <div class="car-card" data-id="12" data-brand="honda" data-price="5500000" data-fuel="petrol" data-transmission="automatic">
+                    <div class="car-img">
+                        <img src="assets/images/end of discussion.jpg" alt="Honda Accord (End of Discussion)">
+                    </div>
+                    <div class="car-info">
+                        <h3>Honda Accord (End of Discussion)</h3>
+                        <p class="price">₦5,500,000</p>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar-alt"></i> 2006</span>
+                            <span><i class="fas fa-road"></i> 160,000 km</span>
+                            <span><i class="fas fa-gas-pump"></i> Petrol</span>
+                            <span><i class="fas fa-cog"></i> Automatic</span>
+                        </div>
+                        <button class="btn btn-outline view-car-btn">View Car</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination Section (Hidden as we show all cars now) -->
+            <div class="pagination" style="display: none;">
+                <button id="prevPage" class="btn btn-outline"><i class="fas fa-chevron-left"></i> Previous</button>
+                <div class="page-numbers" id="pageNumbers"></div>
+                <button id="nextPage" class="btn btn-outline">Next <i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call To Action -->
+    <section class="cta-simple">
+        <div class="container">
+            <h2>Experience Excellence on the Road</h2>
+            <p>Ready to take the wheel? Book a test drive with Bashmal Autos today.</p>
+            <a href="contact.html?subject=test-drive" class="btn btn-primary btn-lg">Book a Test Drive</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">BASHMAL<span>AUTOS</span></a>
+                    <p>The premier destination for luxury and performance vehicles in Nigeria. Quality and trust in every drive.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="cars.html">Cars</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Victoria Island, Lagos, Nigeria</li>
+                        <li><i class="fas fa-phone"></i> +234 807 605 0155</li>
+                        <li><i class="fas fa-envelope"></i> info@bashmalautos.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Bashmal Autos. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Car Details Modal -->
+    <div id="carModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalCarImage" src="" alt="Car Image">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalCarName">Car Name</h2>
+                    <p class="modal-price" id="modalCarPrice">₦0</p>
+                    <div class="modal-specs-grid">
+                        <div class="spec-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <div>
+                                <span>Year</span>
+                                <strong id="modalCarYear">2023</strong>
+                            </div>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-road"></i>
+                            <div>
+                                <span>Mileage</span>
+                                <strong id="modalCarMileage">0 km</strong>
+                            </div>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-gas-pump"></i>
+                            <div>
+                                <span>Fuel</span>
+                                <strong id="modalCarFuel">Petrol</strong>
+                            </div>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-cog"></i>
+                            <div>
+                                <span>Transmission</span>
+                                <strong id="modalCarTransmission">Automatic</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-description">
+                        <h3>Description</h3>
+                        <p>This premium vehicle is in excellent condition, featuring a clean interior, robust engine performance, and all the luxury features you expect from Bashmal Autos. It has been fully inspected and is ready for the Nigerian roads.</p>
+                    </div>
+                    <div class="modal-actions">
+                        <a href="contact.html?subject=test-drive" class="btn btn-primary">Book a Test Drive</a>
+                        <button class="btn btn-outline" id="closeModalBtn">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/cars.js"></script>
+</body>
+</html>

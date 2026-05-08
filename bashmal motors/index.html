@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bashmal Autos| Premium Nigerian Car Dealership</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">BASHMAL<span>MOTORS</span></a>
+            </div>
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="active">Home</a>
+                <a href="cars.html">Cars</a>
+                <a href="services.html">Services</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Drive Your Dream Car with <span class="accent">Bashmal Motors</span></h1>
+            <p>Experience the pinnacle of automotive luxury and performance in Nigeria. We curate only the finest foreign-used and brand-new vehicles.</p>
+            <div class="hero-btns">
+                <a href="cars.html" class="btn btn-primary">Browse Cars</a>
+                <a href="book-test-drive.html" class="btn btn-secondary">Book a Test Drive</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Cars Section -->
+    <section id="cars" class="featured">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Vehicles</h2>
+                <p>Explore our hand-picked selection of premium automobiles available in Lagos and Abuja.</p>
+            </div>
+            
+            <div class="slider-container">
+                <div class="car-slider" id="carSlider">
+                    <!-- Car Card 1 -->
+                    <div class="car-card">
+                        <div class="car-img">
+                            <img src="assets/images/bmw.jpg" alt="Mercedes-Benz G63">
+                        </div>
+                        <div class="car-info">
+                            <h3>BMW F-sports</h3>
+                            <p class="price">₦185,000,000</p>
+                            <div class="specs">
+                                <span><i class="fas fa-tachometer-alt"></i> 240 km/h</span>
+                                <span><i class="fas fa-cog"></i> Automatic</span>
+                            </div>
+                            <a href="cars.html" class="btn btn-outline">View Details</a>
+                        </div>
+                    </div>
+                    <!-- Car Card 2 -->
+                    <div class="car-card">
+                        <div class="car-img">
+                            <img src="assets/images/Lexus RX 350 F-Sport.jpg" alt="Lexus RX 350">
+                        </div>
+                        <div class="car-info">
+                            <h3>Lexus RX 350 F-Sport</h3>
+                            <p class="price">₦48,500,000</p>
+                            <div class="specs">
+                                <span><i class="fas fa-tachometer-alt"></i> 200 km/h</span>
+                                <span><i class="fas fa-cog"></i> Automatic</span>
+                            </div>
+                            <a href="cars.html" class="btn btn-outline">View Details</a>
+                        </div>
+                    </div>
+                    <!-- Car Card 3 -->
+                    <div class="car-card">
+                        <div class="car-img">
+                            <img src="assets/images/land-cruiser.jpg" alt="Toyota Land Cruiser">
+                        </div>
+                        <div class="car-info">
+                            <h3>Toyota Land Cruiser V6</h3>
+                            <p class="price">₦92,000,000</p>
+                            <div class="specs">
+                                <span><i class="fas fa-tachometer-alt"></i> 210 km/h</span>
+                                <span><i class="fas fa-cog"></i> Automatic</span>
+                            </div>
+                            <a href="cars.html" class="btn btn-outline">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                    <button id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="services" class="why-choose">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Bashmal Motors</h2>
+                <p>We provide a seamless experience from selection to ownership in the Nigerian market.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Trusted Dealers</h3>
+                    <p>Verified luxury car importer with a reputation for integrity across Nigeria.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-tags"></i>
+                    <h3>Best Market Prices</h3>
+                    <p>Competitive pricing on all our premium Tokunbo and brand new vehicles.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-hand-holding-usd"></i>
+                    <h3>Flexible Financing</h3>
+                    <p>Partnered with top Nigerian banks to provide easy car loan options.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Certified Vehicles</h3>
+                    <p>Every car undergoes a rigorous inspection and comes with clear custom papers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Deals Section -->
+    <section class="latest-deals">
+        <div class="container">
+            <div class="deals-banner">
+                <div class="deals-content">
+                    <span class="badge">Special Offer</span>
+                    <h2>Deal of the Week: Range Rover Sport</h2>
+                    <p>Get a 5% discount and free comprehensive insurance for the first year on this 2022 Range Rover Sport.</p>
+                    <a href="cars.html" class="btn btn-primary">Claim Offer</a>
+                </div>
+                <div class="deals-image">
+                   <img src="https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&w=800&q=80" alt="Toyota Highlander">
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Clients Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"The service at Bashmal Motors is top-notch. They helped me clear my G-Wagon without any stress. Highly recommended for anyone in Lagos!"</p>
+                    <div class="client-info">
+                        <strong>Chidi Okafor</strong>
+                        <span>Real Estate Developer</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Professional, transparent, and efficient. The paperwork was handled perfectly and I drove away in my Lexus ES 350 the same day."</p>
+                    <div class="client-info">
+                        <strong>Amina Bello</strong>
+                        <span>Business Executive</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call To Action Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to find your perfect match?</h2>
+            <p>Our experts are ready to help you choose the vehicle that fits your lifestyle and the Nigerian roads.</p>
+            <a href="cars.html" class="btn btn-primary btn-lg">Find Your Perfect Car</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">BASHMAL<span>MOTORS</span></a>
+                    <p>The premier destination for luxury and performance vehicles in Nigeria. Quality and trust in every drive.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="cars.html">Cars</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Victoria Island, Lagos, Nigeria</li>
+                        <li><i class="fas fa-phone"></i> +234 807 605 0155</li>
+                        <li><i class="fas fa-envelope"></i> info@bashmalmotors.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Bashmal Motors. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="assets/js/script.js"></script>
+</body>
+</html>

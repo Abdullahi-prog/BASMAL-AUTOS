@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Test Drive | Bashmal Autos</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/book-test-drive.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">BASHMAL<span>AUTOS</span></a>
+            </div>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="cars.html">Cars</a>
+                <a href="services.html">Services</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero Section -->
+    <section class="test-drive-hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Book a <span class="accent">Test Drive</span></h1>
+            <p>Experience the thrill of driving your dream car. Schedule a test drive today at any of our locations in Lagos or Abuja.</p>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking-section">
+        <div class="container">
+            <div class="booking-grid">
+                <!-- Booking Form -->
+                <div class="booking-form-container">
+                    <div class="section-header" style="text-align: left; margin-bottom: 30px;">
+                        <h2>Schedule Your Visit</h2>
+                        <p>Please fill out the form below and our team will contact you to confirm your appointment.</p>
+                    </div>
+                    <form id="testDriveForm" class="booking-form">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="e.g. +234 800 000 0000" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="carModel">Select Car Model *</label>
+                                <select id="carModel" name="carModel" required>
+                                    <option value="">Choose a vehicle</option>
+                                    <option value="toyota-corolla">Toyota Corolla</option>
+                                    <option value="toyota-camry">Toyota Camry</option>
+                                    <option value="toyota-prado">Toyota Prado</option>
+                                    <option value="toyota-highlander">Toyota Highlander</option>
+                                    <option value="mercedes-c300">Mercedes-Benz C300</option>
+                                    <option value="lexus-es350">Lexus ES 350</option>
+                                    <option value="honda-accord">Honda Accord</option>
+                                    <option value="other">Other (Specify in notes)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="preferredDate">Preferred Date *</label>
+                                <input type="date" id="preferredDate" name="preferredDate" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="preferredTime">Preferred Time *</label>
+                                <select id="preferredTime" name="preferredTime" required>
+                                    <option value="">Select time slot</option>
+                                    <option value="morning">Morning (9:00 AM - 12:00 PM)</option>
+                                    <option value="afternoon">Afternoon (12:00 PM - 3:00 PM)</option>
+                                    <option value="evening">Late Afternoon (3:00 PM - 5:00 PM)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="location">Preferred Location *</label>
+                                <select id="location" name="location" required>
+                                    <option value="victoria-island">Victoria Island, Lagos</option>
+                                    <option value="ikeja">Ikeja, Lagos</option>
+                                    <option value="abuja">Maitama, Abuja</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="notes">Additional Notes</label>
+                            <textarea id="notes" name="notes" rows="4" placeholder="Any specific requirements or questions?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg btn-block">Confirm Booking Request</button>
+                        <div id="formStatus" class="form-status"></div>
+                    </form>
+                </div>
+
+                <!-- Why Test Drive Info -->
+                <div class="booking-info">
+                    <div class="info-card">
+                        <h3>Why Test Drive with Us?</h3>
+                        <ul class="benefits-list">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Expert Guidance</strong>
+                                    <p>Our car experts will walk you through every feature and specification of the vehicle.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Real-World Experience</strong>
+                                    <p>Feel how the car handles on Nigerian roads before making your decision.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>No Pressure Environment</strong>
+                                    <p>Take your time to evaluate the car. We're here to help, not to push.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Multi-Car Comparison</strong>
+                                    <p>Interested in more than one? You can schedule back-to-back test drives.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card contact-small">
+                        <h3>Need Help?</h3>
+                        <p>If you prefer to book over the phone, give us a call:</p>
+                        <a href="tel:+2348076050155" class="phone-link"><i class="fas fa-phone"></i> +234 807 605 0155</a>
+                        <p style="margin-top: 15px;"><strong>Operating Hours:</strong><br>Mon - Fri: 8:00 AM - 6:00 PM<br>Sat: 9:00 AM - 4:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-test-drive">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Drivers Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p>"The test drive was very professional. They took me through a route that really showed the car's suspension and power. Bought the Prado immediately after!"</p>
+                    <div class="client-info">
+                        <strong>Olawale Johnson</strong>
+                        <span>Lagos</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p>"I was undecided between the ES 350 and the C300. Booking a test drive for both helped me make the right choice for my daily commute in Abuja."</p>
+                    <div class="client-info">
+                        <strong>Nneka Obi</strong>
+                        <span>Abuja</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">BASHMAL<span>AUTOS</span></a>
+                    <p>The premier destination for luxury and performance vehicles in Nigeria. Quality and trust in every drive.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="cars.html">Cars</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Victoria Island, Lagos, Nigeria</li>
+                        <li><i class="fas fa-phone"></i> +234 807 605 0155</li>
+                        <li><i class="fas fa-envelope"></i> info@bashmalautos.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Bashmal Autos. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/book-test-drive.js"></script>
+</body>
+</html>
